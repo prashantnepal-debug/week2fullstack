@@ -33,7 +33,7 @@ $featuredCourses = [
         "category" => [
             "Type" => "Practice",
             "Level" => "Intermediate",
-            "Length" => 5
+            "Length" => 10
         ]
     ]
 ];
